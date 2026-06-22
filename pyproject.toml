@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "data-pipeline"
+version = "0.1.0"
+description = ""
+authors = ["Yael <yael.bensaya@ox.security>"]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.11"
+cryptography = "^43.0.3"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
