@@ -6,7 +6,7 @@ authors = ["Yael <yael.bensaya@ox.security>"]
 
 [tool.poetry.dependencies]
 python = ">=3.10,<3.11"
-cryptography = "^43.0.3"
+cryptography = "^49.0.0"
 
 [build-system]
 requires = ["poetry-core"]
